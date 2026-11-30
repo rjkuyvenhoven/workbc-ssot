@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict Qul9UV0hMv8i97GF7jRlSxTvN7YIRE0xSHW5T3BRby4XYCZgqLkxi1IhqGNVUga
+\restrict VYsBPRozz1vRdBepN2bWH5qr6snh8cMSvBmzZB2hHVdtzFHk5nkuxR4Dyepzbn8
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -56182,14 +56182,14 @@ COPY public.career_transition_opportunities (noc, title, teer, option_noc, optio
 00018	Senior managers - public and private sector	Management	30010	Managers in health care	Management	high	5.79794157599756
 00018	Senior managers - public and private sector	Management	40021	School principals and administrators of elementary and secondary education	Management	high	5.99019401716946
 00018	Senior managers - public and private sector	Management	40020	Administrators - post-secondary education and vocational training	Management	medium	6.68057961573928
-00018	Senior managers - public and private sector	Management	40019	Other managers in public administration	Management	medium	6.70145672440836
+00018	Senior managers - public and private sector	ManagementxXx	40019	Other managers in public administration	Management	medium	6.70145672440836
 00018	Senior managers - public and private sector	Management	10012	Purchasing managers	Management	medium	6.93352131927996
 00018	Senior managers - public and private sector	Management	70020	Managers in transportation	Management	medium	7.11656585031353
 00018	Senior managers - public and private sector	Management	60010	Corporate sales managers	Management	medium	7.41692512977668
 00018	Senior managers - public and private sector	Management	21202	Urban and land use planners	University Degree	medium	7.86425556864024
 00018	Senior managers - public and private sector	Management	41405	Education policy researchers, consultants and program officers	University Degree	medium	8.24717525197263
 00018	Senior managers - public and private sector	Management	10029	Other business services managers	Management	medium	8.36454687975598
-00018	Senior managers - public and private sector	Management	10011	Human resources managers	Management	medium	8.53580142231239
+00018	Senior managers - public and private sector	ManagementxXx	10011	Human resources managers	Management	medium	8.53580142231239
 00018	Senior managers - public and private sector	Management	40030	Managers in social, community and correctional services	Management	medium	8.64076078122044
 00018	Senior managers - public and private sector	Management	22232	Occupational health and safety specialists	College Diploma or Apprenticeship, 2 or more years	medium	9.01445331187428
 00018	Senior managers - public and private sector	Management	90010	Manufacturing managers	Management	medium	9.09822469861084
@@ -92149,7 +92149,7 @@ monthly_labour_market_updates	Labour Force Survey (monthly, seasonally adjusted)
 high_opportunity_occupations	2026 High Opportunity Occupations	2026-01-01 08:00:00+00	\N	HOO_BC_and_Region_for_new_tool_2026-08-05_2	Sheet 1	A2-O857	BC Labour Market Information Office	2026-11-26 12:53:00+00
 career_provincial	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Provincial Outlook	A4-L515	\N	2026-11-26 15:06:00+00
 career_regional	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Regional Outlook	A5-AC516	\N	2026-11-26 15:06:00+00
-career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_9	Sheet 1	A2-I10081	\N	2026-11-30 12:17:00+00
+career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_10	Sheet 1	A2-I10081	\N	2026-11-30 12:57:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict Qul9UV0hMv8i97GF7jRlSxTvN7YIRE0xSHW5T3BRby4XYCZgqLkxi1IhqGNVUga
+\unrestrict VYsBPRozz1vRdBepN2bWH5qr6snh8cMSvBmzZB2hHVdtzFHk5nkuxR4Dyepzbn8
 
