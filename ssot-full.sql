@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict s5OsZ2PQS3uImr3VGVRwucwFfbkbrdcPuZPaX4h0U2QVZg0FBe5qw3cUNUP2gaL
+\restrict Qul9UV0hMv8i97GF7jRlSxTvN7YIRE0xSHW5T3BRby4XYCZgqLkxi1IhqGNVUga
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -92039,7 +92039,6 @@ regional_top_occupations	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	Wo
 career_trek	\N	2026-01-01 08:00:00+00	\N	SSOT_WorkBC_Career_Trek_2025_26__Apr24	LMO	A2-J204	\N	2026-04-24 08:00:00+00
 career_search_openings	\N	2024-01-01 08:00:00+00	\N	Career_Search_Tool_Job_Openings_2024_Jan_13_2025	Sheet 1	A2-L35617	\N	2025-01-13 08:00:00+00
 career_search_groups	\N	2024-01-01 08:00:00+00	\N	career_search_tool_occupation_groups_manual_update_2024_Jan_15_2025	Sheet 1	A2-C10492	\N	2025-01-15 08:00:00+00
-career_transition_opportunities	\N	2026-01-01 08:00:00+00	\N	career_transition_tool_opportunities_2026-08-05	Sheet 1	A2-I10081	\N	2026-08-05 08:00:00+00
 onet_nocs	\N	2021-01-01 08:00:00+00	\N	onet2019_soc2018_noc2016_noc2021_crosswalk	Sheet1	A2-F1977	\N	2024-09-17 08:00:00+00
 nocs	\N	2021-01-01 08:00:00+00	\N	NOC2021/*	\N	\N	\N	2024-07-08 08:00:00+00
 industries	\N	2021-01-01 08:00:00+00	\N	EDM/*	\N	\N	\N	2024-04-15 08:00:00+00
@@ -92150,6 +92149,7 @@ monthly_labour_market_updates	Labour Force Survey (monthly, seasonally adjusted)
 high_opportunity_occupations	2026 High Opportunity Occupations	2026-01-01 08:00:00+00	\N	HOO_BC_and_Region_for_new_tool_2026-08-05_2	Sheet 1	A2-O857	BC Labour Market Information Office	2026-11-26 12:53:00+00
 career_provincial	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Provincial Outlook	A4-L515	\N	2026-11-26 15:06:00+00
 career_regional	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Regional Outlook	A5-AC516	\N	2026-11-26 15:06:00+00
+career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_9	Sheet 1	A2-I10081	\N	2026-11-30 12:17:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict s5OsZ2PQS3uImr3VGVRwucwFfbkbrdcPuZPaX4h0U2QVZg0FBe5qw3cUNUP2gaL
+\unrestrict Qul9UV0hMv8i97GF7jRlSxTvN7YIRE0xSHW5T3BRby4XYCZgqLkxi1IhqGNVUga
 
