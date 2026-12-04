@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict oGygdQemcEKmtDX02bss0ljXAe7pj9AceoxoJ7QQgHsURHayv3SBD3b756PwQaj
+\restrict omkwgvA2csJRRqOUsKzzgIpApE2GEZyhXouezu6hMoN51TNgCeb8EXxsdEeAuhu
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -92028,7 +92028,6 @@ occupational_interests	\N	2023-01-01 08:00:00+00	\N	Occupational_Interests_2023_
 fyp_categories_interests	\N	2025-01-01 08:00:00+00	\N	FYP - Categories, Areas of interest, and NOCs 2025-04-23	CONSOLIDATED LIST	A2-F909	\N	2025-04-23 08:00:00+00
 monthly_labour_market_updates	Monthly Labour Force Survey, 3-month moving average, seasonally unadjusted	1971-11-26 08:00:00+00	unemployment_pct	\N	\N	\N	\N	\N
 industry_outlook	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Industry_Profile_2026-08-05	Sheet1	A3-H20	\N	2026-08-05 08:00:00+00
-openings_industry	\N	2026-01-01 08:00:00+00	\N	top_10_careers_by_aggregate_industry_2026-08-05	Sheet 1	A2-D181	\N	2026-08-05 08:00:00+00
 labour_force_survey_industry	2024 Labour Force Survey	2024-01-01 08:00:00+00	\N	2024_LFS_data_sheet(2025-02-26)	Industry Profiles	A5-BC23	BC Labour Market Information Office	2025-11-24 08:00:00+00
 labour_force_survey_regional_employment	2024 Labour Force Survey	2024-01-01 08:00:00+00	\N	2024_LFS_data_sheet(2025-02-26)	Regional Profiles	A6-V13	BC Labour Market Information Office	2025-11-24 08:00:00+00
 labour_force_survey_regional_industry_region	2024 Labour Force Survey	2024-01-01 08:00:00+00	\N	2024_LFS_data_sheet(2025-02-26)	Regional Profiles	A21-AK28	BC Labour Market Information Office	2025-11-24 08:00:00+00
@@ -92150,6 +92149,7 @@ career_provincial	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_
 career_regional	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Regional Outlook	A5-AC516	\N	2026-11-26 15:06:00+00
 career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_10	Sheet 1	A2-I10081	\N	2026-11-30 12:57:00+00
 openings_careers	2026 B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	0-Job_Openings_by_Industry_LMO_2026-08-05_15	Career Profiles	A5-Q515	\N	2026-12-04 10:29:00+00
+openings_industry	\N	2026-01-01 08:00:00+00	\N	0-top_10_careers_by_aggregate_industry_2026-08-05_2	Sheet 1	A2-D181	\N	2026-12-04 15:16:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict oGygdQemcEKmtDX02bss0ljXAe7pj9AceoxoJ7QQgHsURHayv3SBD3b756PwQaj
+\unrestrict omkwgvA2csJRRqOUsKzzgIpApE2GEZyhXouezu6hMoN51TNgCeb8EXxsdEeAuhu
 
