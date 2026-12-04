@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict VYsBPRozz1vRdBepN2bWH5qr6snh8cMSvBmzZB2hHVdtzFHk5nkuxR4Dyepzbn8
+\restrict bAJNO5sgjQtU250lKZmQMwefkBYHZRNJjpo0zzVAMUcHFqbmD9bckvy0fxizJnF
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -92021,7 +92021,6 @@ COPY public.sources (endpoint, label, period, datapoint, filename, sheet, range,
 wages	B.C. Labour Market Information Office, derived from 2025 Job Bank Wage data	2025-01-01 08:00:00+00	\N	WorkBC_2025_Wage_Data	Data Table	A2-I513	\N	2026-02-02 08:00:00+00
 titles	\N	2021-01-01 08:00:00+00	\N	NOC2021/noc_2021_version_1.0_-_elements.csv	\N	\N	\N	2026-08-06 08:00:00+00
 skills	\N	2021-01-01 08:00:00+00	\N	skills_data_for_career_profiles_2026-08-05	Sheet 1	A2-G17641	\N	2026-08-05 08:00:00+00
-openings_careers	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	Job_Openings_by_Industry_LMO_2026-08-05	Career Profiles	A5-Q515	\N	2026-08-05 08:00:00+00
 education	\N	2023-01-01 08:00:00+00	\N	All_Occupations'_TEERs_2023_Jan22_24	Sheet 1	A2-D513	\N	2024-01-22 08:00:00+00
 census	2021 Census	2021-01-01 08:00:00+00	\N	2021_Census_Jan18_23	Career Profiles	A5-R516	\N	2023-01-18 08:00:00+00
 career_related	\N	2021-01-01 08:00:00+00	\N	NOC2021/noc_2021_version_1.0_-_elements.csv	\N	\N	\N	2026-08-06 08:00:00+00
@@ -92150,6 +92149,7 @@ high_opportunity_occupations	2026 High Opportunity Occupations	2026-01-01 08:00:
 career_provincial	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Provincial Outlook	A4-L515	\N	2026-11-26 15:06:00+00
 career_regional	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Regional Outlook	A5-AC516	\N	2026-11-26 15:06:00+00
 career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_10	Sheet 1	A2-I10081	\N	2026-11-30 12:57:00+00
+openings_careers	2026 Job Openings by Industry LMO	2026-01-01 08:00:00+00	\N	0-Job_Openings_by_Industry_LMO_2026-08-05_14	Career Profiles	A5-Q515	\N	2026-12-04 10:19:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict VYsBPRozz1vRdBepN2bWH5qr6snh8cMSvBmzZB2hHVdtzFHk5nkuxR4Dyepzbn8
+\unrestrict bAJNO5sgjQtU250lKZmQMwefkBYHZRNJjpo0zzVAMUcHFqbmD9bckvy0fxizJnF
 
