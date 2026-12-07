@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict omkwgvA2csJRRqOUsKzzgIpApE2GEZyhXouezu6hMoN51TNgCeb8EXxsdEeAuhu
+\restrict 6FxxnMjsD3m7wWhL5A2LGQ66N0Ia1MVpFCw357EQoFKKuXnLWywDkYqxqXcTa0p
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -92149,7 +92149,7 @@ career_provincial	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_
 career_regional	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Regional Outlook	A5-AC516	\N	2026-11-26 15:06:00+00
 career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_10	Sheet 1	A2-I10081	\N	2026-11-30 12:57:00+00
 openings_careers	2026 B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	0-Job_Openings_by_Industry_LMO_2026-08-05_15	Career Profiles	A5-Q515	\N	2026-12-04 10:29:00+00
-openings_industry	\N	2026-01-01 08:00:00+00	\N	0-top_10_careers_by_aggregate_industry_2026-08-05_2	Sheet 1	A2-D181	\N	2026-12-04 15:16:00+00
+openings_industry	\N	2026-01-01 08:00:00+00	\N	top_10_careers_by_aggregate_industry_2026-08-05	Sheet 1	A2-D181	\N	2026-12-07 09:26:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict omkwgvA2csJRRqOUsKzzgIpApE2GEZyhXouezu6hMoN51TNgCeb8EXxsdEeAuhu
+\unrestrict 6FxxnMjsD3m7wWhL5A2LGQ66N0Ia1MVpFCw357EQoFKKuXnLWywDkYqxqXcTa0p
 
