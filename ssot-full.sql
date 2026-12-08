@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict HAqXJuYnZ68IbXu7o2i13NjPWwsHfMvHUOKReneLBPxj7g0fNGbS2Sb5r5NuipZ
+\restrict 2m4cjo4NxpdJJNhPJbX4Nwa1cZMoPdNvHyLT2df5EDcaz5Hnse7nugmcIlsaFRC
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -92147,9 +92147,9 @@ career_provincial	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_
 career_regional	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Profile_Data_2026-08-05_22	Regional Outlook	A5-AC516	\N	2026-11-26 15:06:00+00
 career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_10	Sheet 1	A2-I10081	\N	2026-11-30 12:57:00+00
 openings_careers	2026 B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	0-Job_Openings_by_Industry_LMO_2026-08-05_15	Career Profiles	A5-Q515	\N	2026-12-04 10:29:00+00
-openings_industry	\N	2026-01-01 08:00:00+00	\N	top_10_careers_by_aggregate_industry_2026-08-05	Sheet 1	A2-D181	\N	2026-12-07 09:26:00+00
 regional_labour_market_outlook	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_11	Regional Profiles - LMO	A5-L12	\N	2026-12-07 15:19:00+00
 regional_top_occupations	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_11	Top Occupation	A4-D73	\N	2026-12-07 15:19:00+00
+openings_industry	\N	2026-01-01 08:00:00+00	\N	top_10_careers_by_aggregate_industry_2026-08-05_1	Sheet 1	A2-D181	\N	2026-12-08 12:57:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict HAqXJuYnZ68IbXu7o2i13NjPWwsHfMvHUOKReneLBPxj7g0fNGbS2Sb5r5NuipZ
+\unrestrict 2m4cjo4NxpdJJNhPJbX4Nwa1cZMoPdNvHyLT2df5EDcaz5Hnse7nugmcIlsaFRC
 
