@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 6FxxnMjsD3m7wWhL5A2LGQ66N0Ia1MVpFCw357EQoFKKuXnLWywDkYqxqXcTa0p
+\restrict HAqXJuYnZ68IbXu7o2i13NjPWwsHfMvHUOKReneLBPxj7g0fNGbS2Sb5r5NuipZ
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -74277,13 +74277,13 @@ wholesale_trade	13100	Administrative officers	680
 
 COPY public.regional_labour_market_outlook (region, job_openings_first5y, job_openings_second5y, job_openings_10y, replacement_of_retiring_workers_openings, replacement_of_retiring_workers_pct, new_jobs_due_to_economic_growth_openings, new_jobs_due_to_economic_growth_pct, forecasted_total_employment_growth_10y, forecasted_annual_employment_growth_rate, forecasted_employment_growth_rate_first5y, forecasted_employment_growth_rate_second5y) FROM stdin;
 british_columbia	472370	506020	978390	676510	69.1	301880	30.9	302950	1	1	1
-mainland_southwest	297300	328890	626180	413950	66.10000000000001	212230	33.900000000000006	210530	1	1	1.0999999999999999
-vancouver_island_coast	75510	87410	162920	119590	73.4	43330	26.6	44500	0.8999999999999999	0.7000000000000001	1.0999999999999999
+mainland_southwest	297300	328890	626180	413950	66.1	212230	33.9	210530	1	1	1.1
+vancouver_island_coast	75510	87410	162920	119590	73.4	43330	26.6	44500	0.9	0.7	1.1
 north_coast_nechako	7780	4200	11980	10080	84.2	1900	15.8	2070	0.5	1.2	-0.3
 cariboo	11170	10790	21960	18920	86.2	3040	13.8	3450	0.4	0.5	0.4
-kootenay	13810	13470	27280	22110	81	5170	19	5590	0.6	0.7000000000000001	0.6
-northeast	6570	5670	12240	8810	72	3430	28.000000000000004	3490	0.8999999999999999	1.2	0.6
-thompson_okanagan	60240	55590	115830	83040	71.7	32790	28.299999999999997	33330	1	1.2	0.8999999999999999
+kootenay	13810	13470	27280	22110	81	5170	19	5590	0.6	0.7	0.6
+northeast	6570	5670	12240	8810	72	3430	28	3490	0.9	1.2	0.6
+thompson_okanagan	60240	55590	115830	83040	71.7	32790	28.3	33330	1	1.2	0.9
 \.
 
 
@@ -92032,8 +92032,6 @@ labour_force_survey_industry	2024 Labour Force Survey	2024-01-01 08:00:00+00	\N	
 labour_force_survey_regional_employment	2024 Labour Force Survey	2024-01-01 08:00:00+00	\N	2024_LFS_data_sheet(2025-02-26)	Regional Profiles	A6-V13	BC Labour Market Information Office	2025-11-24 08:00:00+00
 labour_force_survey_regional_industry_region	2024 Labour Force Survey	2024-01-01 08:00:00+00	\N	2024_LFS_data_sheet(2025-02-26)	Regional Profiles	A21-AK28	BC Labour Market Information Office	2025-11-24 08:00:00+00
 labour_force_survey_regional_industry_province	2024 Labour Force Survey	2024-01-01 08:00:00+00	\N	2024_LFS_data_sheet(2025-02-26)	Regional Profiles	A35-U42	BC Labour Market Information Office	2025-11-24 08:00:00+00
-regional_labour_market_outlook	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05	Regional Profiles - LMO	A5-L12	\N	2026-08-05 08:00:00+00
-regional_top_occupations	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05	Top Occupation	A4-D73	\N	2026-08-05 08:00:00+00
 career_trek	\N	2026-01-01 08:00:00+00	\N	SSOT_WorkBC_Career_Trek_2025_26__Apr24	LMO	A2-J204	\N	2026-04-24 08:00:00+00
 career_search_openings	\N	2024-01-01 08:00:00+00	\N	Career_Search_Tool_Job_Openings_2024_Jan_13_2025	Sheet 1	A2-L35617	\N	2025-01-13 08:00:00+00
 career_search_groups	\N	2024-01-01 08:00:00+00	\N	career_search_tool_occupation_groups_manual_update_2024_Jan_15_2025	Sheet 1	A2-C10492	\N	2025-01-15 08:00:00+00
@@ -92150,6 +92148,8 @@ career_regional	2026 Career Profile	2026-01-01 08:00:00+00	\N	0-WorkBC_Career_Pr
 career_transition_opportunities	2026 Career Transition Opportunities	2026-01-01 08:00:00+00	\N	0-career_transition_tool_opportunities_2026-08-05_10	Sheet 1	A2-I10081	\N	2026-11-30 12:57:00+00
 openings_careers	2026 B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	0-Job_Openings_by_Industry_LMO_2026-08-05_15	Career Profiles	A5-Q515	\N	2026-12-04 10:29:00+00
 openings_industry	\N	2026-01-01 08:00:00+00	\N	top_10_careers_by_aggregate_industry_2026-08-05	Sheet 1	A2-D181	\N	2026-12-07 09:26:00+00
+regional_labour_market_outlook	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_11	Regional Profiles - LMO	A5-L12	\N	2026-12-07 15:19:00+00
+regional_top_occupations	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_11	Top Occupation	A4-D73	\N	2026-12-07 15:19:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 6FxxnMjsD3m7wWhL5A2LGQ66N0Ia1MVpFCw357EQoFKKuXnLWywDkYqxqXcTa0p
+\unrestrict HAqXJuYnZ68IbXu7o2i13NjPWwsHfMvHUOKReneLBPxj7g0fNGbS2Sb5r5NuipZ
 
