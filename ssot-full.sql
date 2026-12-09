@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict aJJYF3ZhGjNrVyXntJETqMhMhXeIoWPwonGBBpabKyRbn80vGP9RA3KJRvmXIek
+\restrict 9as58HVyLquR0gNnc7f9sWvCSR3QjeAmPfrSedKshgFJBn5goSXphBGv1yoLUMP
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -92020,7 +92020,6 @@ COPY public.skills (noc, skills_competencies, importance, importance_description
 COPY public.sources (endpoint, label, period, datapoint, filename, sheet, range, author, date) FROM stdin;
 wages	B.C. Labour Market Information Office, derived from 2025 Job Bank Wage data	2025-01-01 08:00:00+00	\N	WorkBC_2025_Wage_Data	Data Table	A2-I513	\N	2026-02-02 08:00:00+00
 titles	\N	2021-01-01 08:00:00+00	\N	NOC2021/noc_2021_version_1.0_-_elements.csv	\N	\N	\N	2026-08-06 08:00:00+00
-skills	\N	2021-01-01 08:00:00+00	\N	skills_data_for_career_profiles_2026-08-05	Sheet 1	A2-G17641	\N	2026-08-05 08:00:00+00
 education	\N	2023-01-01 08:00:00+00	\N	All_Occupations'_TEERs_2023_Jan22_24	Sheet 1	A2-D513	\N	2024-01-22 08:00:00+00
 census	2021 Census	2021-01-01 08:00:00+00	\N	2021_Census_Jan18_23	Career Profiles	A5-R516	\N	2023-01-18 08:00:00+00
 career_related	\N	2021-01-01 08:00:00+00	\N	NOC2021/noc_2021_version_1.0_-_elements.csv	\N	\N	\N	2026-08-06 08:00:00+00
@@ -92150,6 +92149,7 @@ openings_careers	2026 B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	0-Job
 openings_industry	\N	2026-01-01 08:00:00+00	\N	top_10_careers_by_aggregate_industry_2026-08-05_1	Sheet 1	A2-D181	\N	2026-12-08 12:57:00+00
 regional_labour_market_outlook	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_12	Regional Profiles - LMO	A5-L12	\N	2026-12-08 14:47:00+00
 regional_top_occupations	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_12	Top Occupation	A4-D73	\N	2026-12-08 14:47:00+00
+skills	\N	2026-01-01 08:00:00+00	\N	0-skills_data_for_career_profiles_2026-08-05_6	Sheet 1	A2-G17641	\N	2026-12-09 15:38:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict aJJYF3ZhGjNrVyXntJETqMhMhXeIoWPwonGBBpabKyRbn80vGP9RA3KJRvmXIek
+\unrestrict 9as58HVyLquR0gNnc7f9sWvCSR3QjeAmPfrSedKshgFJBn5goSXphBGv1yoLUMP
 
