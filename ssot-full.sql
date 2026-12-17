@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 7EsLNewobu3HAheTZEBjTvF3OWRKDwtXJAWPde1iWLS42UCA1GV7zUNluVLQIKT
+\restrict ch4Y8eoclbZcalpXyzMt9eWkdLFCuPKitGg9HfVF7AvmIXhCSApkJSyxtGiNhoq
 
 -- Dumped from database version 16.16 (Debian 16.16-1.pgdg12+1)
 -- Dumped by pg_dump version 16.16 (Debian 16.16-1.pgdg12+1)
@@ -92148,8 +92148,8 @@ openings_careers	2026 B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	0-Job
 openings_industry	\N	2026-01-01 08:00:00+00	\N	top_10_careers_by_aggregate_industry_2026-08-05_1	Sheet 1	A2-D181	\N	2026-12-08 12:57:00+00
 regional_labour_market_outlook	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_12	Regional Profiles - LMO	A5-L12	\N	2026-12-08 14:47:00+00
 regional_top_occupations	B.C. Labour Market Outlook	2026-01-01 08:00:00+00	\N	WorkBC_Regional_Profile_Data_2026-08-05_12	Top Occupation	A4-D73	\N	2026-12-08 14:47:00+00
-skills	\N	2026-01-01 08:00:00+00	\N	0-skills_data_for_career_profiles_2026-08-05_6	Sheet 1	A2-G17641	\N	2026-12-09 15:38:00+00
 wages	B.C. Labour Market Information Office, derived from 2025 Job Bank Wage data	2026-01-01 08:00:00+00	\N	WorkBC_2025_Wage_Data_0	Data Table	A2-I513	\N	2026-12-17 11:51:00+00
+skills	\N	2026-01-01 08:00:00+00	\N	skills_data_for_career_profiles_2026-08-05_1	Sheet 1	A2-G17641	\N	2026-12-17 11:57:00+00
 \.
 
 
@@ -121604,5 +121604,5 @@ ALTER EVENT TRIGGER pgrst_watch OWNER TO workbc;
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 7EsLNewobu3HAheTZEBjTvF3OWRKDwtXJAWPde1iWLS42UCA1GV7zUNluVLQIKT
+\unrestrict ch4Y8eoclbZcalpXyzMt9eWkdLFCuPKitGg9HfVF7AvmIXhCSApkJSyxtGiNhoq
 
